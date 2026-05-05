@@ -1,0 +1,219 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.primaryText {
+  color: #f1f5f9;
+}
+.secondaryText {
+  color: #94a3b8;
+}
+body {
+  background: #0f172a;
+}
+
+.navlink-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navlink-list li {
+  padding: 3px;
+}
+.secondaryBG {
+  background-color: #1e293b;
+}
+.navbar {
+   background: rgba(19, 37, 65, 0.15);
+  color: #e2e8f0;
+width: 100%;
+  height: 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 14px;
+   position: fixed;
+  top: 0;
+  z-index: 1;
+    backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+   
+ 
+}
+.main {
+  height: 100vh;
+  width: 100vw;
+  background-color: #0f172a;
+}
+.img-div {
+  height: 590px;
+  width: 590px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b, #4c1d95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.4);
+}
+.title-div {
+  height: 590px;
+  width: 590px;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b, #4c1d95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.4);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+  text-align: center;
+}
+
+.hero-title span {
+  color: #a855f7;
+}
+
+.btn-primary {
+  background: #240a3b;
+  color: white;
+
+  border-radius: 8px;
+  margin-right: 10px;
+  transition: 0.3s;
+  height: 30px;
+  width: 85px;
+  text-align: center;
+}
+
+.btn-primary:hover {
+  background: #320e54;
+}
+
+.btn-secondary {
+  border: 1px solid #a855f7;
+  color: #a855f7;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.about-me{
+  height: 260px;
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  color: whitesmoke;
+ background: linear-gradient(135deg, #0f172a, #1e1b4b, #4c1d95);
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.4);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+ gap: 18px; 
+}
+
+.skills{
+height: 360px;
+width: 90vw;
+color: whitesmoke;
+background: linear-gradient(135deg, #0f172a, #1e1b4b, #4c1d95);
+box-shadow: 0 10px 40px rgba(168, 85, 247, 0.4);
+border-radius: 20px;
+padding: 20px;
+backdrop-filter: blur(10px);
+}
+.skills-btn{
+    width: 104px; height: 43px; background: linear-gradient(135deg, #0f172a, #1e1b4b, #4c1d95); border-radius:9px;
+    display: flex; align-items: center; justify-content: center; padding: 6px;
+   
+      
+}
+
+.skills-btn:hover{
+    box-shadow: 0 12px 12px rgba(168, 85, 247, 0.4);
+     transition: 0.3s;
+}
+
+
+.contact{
+height: 460px;
+width: 90vw;
+color: whitesmoke;
+background: linear-gradient(135deg, #0f172a, #1e1b4b, #4c1d95);
+box-shadow: 0 10px 40px rgba(168, 85, 247, 0.4);
+border-radius: 20px;
+padding: 20px;
+backdrop-filter: blur(10px);
+}
+
+.contact-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  margin-top: 50px;
+}
+
+.contact-box {
+  width: 400px;
+  max-width: 90vw;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 25px;
+
+  background: linear-gradient(135deg, #0f172a, #1e1b4b, #4c1d95);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+
+.contact-box input,
+.contact-box textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: white;
+  font-size: 14px;
+}
+
+
+.contact-box input::placeholder,
+.contact-box textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+.contact-box button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #8b5cf6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover {
+  background: #7c3aed;
+  transform: translateY(-2px);
+}
